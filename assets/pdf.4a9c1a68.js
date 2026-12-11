@@ -1,0 +1,1 @@
+import{a as r,o as n,i as o,n as s}from"./index.6702ad2f.js";const d=r({__name:"pdf",setup(t){return(a,e)=>(n(),o("div",null,[...e[0]||(e[0]=[s("embed",{src:"/resource/pdf/preview.pdf"},null,-1)])]))}});export{d as default};

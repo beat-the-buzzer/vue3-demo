@@ -1,0 +1,1 @@
+import{R as o}from"./responsiveObserve.cf67a910.js";import{w as s,K as u,ah as t}from"./index.6702ad2f.js";function c(){var n=s({}),e=null;return u(function(){e=o.subscribe(function(r){n.value=r})}),t(function(){o.unsubscribe(e)}),n}export{c as u};
