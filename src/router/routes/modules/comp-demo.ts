@@ -56,11 +56,11 @@ const compDemo: AppRouteModule = {
       },
     },
     {
-      path: 'preview',
-      name: 'Preview',
-      component: () => import('/@/views/comp-demo/preview/index.vue'),
+      path: 'data-link',
+      name: 'DataLink',
+      component: () => import('/@/views/comp-demo/data-link/index.vue'),
       meta: {
-        title: '预览',
+        title: '数据链路图',
         // icon: 'simple-icons:about-dot-me',
         // hideMenu: true,
       },
